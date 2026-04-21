@@ -11,7 +11,7 @@ public class Fibonacci {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
 
-        System.out.print("Masukkan jumlah suku (n): ");
+        System.out.print("Masukkan jumlah suku fibonacci: ");
         int n = input.nextInt();
 
         System.out.println("------------------------------------");
